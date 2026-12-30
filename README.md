@@ -1,16 +1,19 @@
-## Hi there 👋
+# Cailey Evans
 
-<!--
-**CaileyEvans/CaileyEvans** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Applied AI | Product Innovation | Creative Direction**
 
-Here are some ideas to get you started:
+I design and direct products using AI, with a particular interest in what emerging technology makes possible that wasn't possible before.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My background in business and aerospace operations informs how I approach innovation: with imagination, discernment, precision, and accountability.
+
+**Featured work**
+
+[Emberwick](https://github.com/CaileyEvans/emberwick) — An original, interactive 3D browser game I designed and directed.
+
+I'm interested in advancing the capabilities of AI, developing meaningful digital products, and contributing to teams shaping the next generation of intelligent technology.
+
+Open to opportunities in AI operations, AI enablement, and applied AI.
+
+Dallas–Fort Worth, Texas | Remote preferred
+
+[LinkedIn](https://www.linkedin.com/in/cailey-evans)
